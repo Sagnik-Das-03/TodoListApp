@@ -23,5 +23,5 @@ data class TodoEntity(
 )
 
 val TodoEntity.addDate:String @SuppressLint("SimpleDateFormat")
-get() = SimpleDateFormat("yyyy/MM/dd hh:mm").format(Date(added))
+get() = SimpleDateFormat("d MMM, HH:mm").format(Date(added))
 
